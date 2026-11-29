@@ -15,23 +15,24 @@ export default function About() {
           <p className="label">The person behind it</p>
           <h2>Hi, I'm Temitayo.</h2>
           <p>
-            According to Google, I'm "a Nigerian creative technologist, visual designer, and
-            full-stack digital product developer." Big grammar. In plain English: I design your
-            brand, then build the website it lives on.
+            Most brands don't break in the design or in the code. They break in the handoff:
+            the logo goes to one person, the website to another, and nobody owns how the whole
+            thing feels. I sit on both sides of that line.
           </p>
           <p>
-            My work spans brand identity, visual systems, and full-stack web development, for
-            startups, food brands, real estate businesses, and event brands across Nigeria. I
-            share the thinking behind it on LinkedIn, for anyone trying to make design and dev
-            work together instead of fighting each other.
+            Google files me under "creative technologist," which is a fancy way of saying I'm
+            the designer <em>and</em> the developer on your project. I build brand identities
+            and visual systems, then code the websites and products they live in, for startups,
+            food brands, real estate businesses, and event brands across Nigeria. You deal with
+            one person, and nothing gets lost in translation.
           </p>
           <p>
-            I don't only build for clients. I'm the creator of{' '}
-            <strong>Compass OOU</strong>, the campus map students use to find their way around
-            Olabisi Onabanjo University. Right now I'm also building <strong>Boundrix</strong>,
-            an AI tool that helps Nigerian and African freelancers shut down scope creep and set
-            clear client boundaries, and <strong>Nelway</strong>, an AI career platform that
-            brings CVs, job matching, applications and interview prep into one place.
+            I also build for the problems I keep running into.{' '}
+            <strong>Compass OOU</strong> helps students find their way around Olabisi Onabanjo
+            University. <strong>Boundrix</strong> helps freelancers hold a boundary without
+            losing a client. <strong>Nelway</strong> is bringing CVs, job matching and
+            applications into one place. And on LinkedIn, I share what I'm learning about making
+            design and dev work together instead of fighting each other.
           </p>
           <div className="atags">
             <span>Brand identity</span>

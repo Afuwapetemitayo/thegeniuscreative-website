@@ -55,7 +55,7 @@ const projects = [
     solution: "Nelway: an AI-powered career management platform that puts the essential career tools in one place. Create and improve your CV, explore opportunities, find roles that match your skills, prepare tailored applications and cover letters, practise for interviews and track every application.",
     solutionLong: "Nelway is an AI-powered career management platform built to help people take control of their professional journeys. It brings the tools people need into one place: users can create and improve CVs, explore job opportunities, find roles that match their skills, prepare tailored applications and cover letters, practise for interviews and track their job applications. I designed the whole product: a design system in light and dark, 71 desktop screens, 63 mobile screens, a dark version of every screen and nine CV and résumé templates. The goal is simple: make navigating the job market easier, more organised and more effective.",
     result: 'A career platform that brings CV tools, job matching, applications and tracking into one place.',
-    liveUrl: 'https://nelway.vercel.app',
+    liveUrl: 'https://usenelway.com/',
     client: 'Nelway',
     role: 'Product design / development',
     timeline: 'In progress',
